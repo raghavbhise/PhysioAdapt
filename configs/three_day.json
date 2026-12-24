@@ -1,0 +1,51 @@
+{
+  "experiment": "three_day",
+  "base_config": "configs/default.json",
+  "seed": 42,
+  "user_id": "demo_user_001",
+  "burn_in_days": 14,
+  "days": [
+    {
+      "day": 1,
+      "label": "good_recovery",
+      "daily_input": {
+        "resting_hr_bpm": 58.0,
+        "hrv_ms": 68.0,
+        "sleep_hours": 8.0,
+        "sleep_quality": 86.0,
+        "acute_load": 40.0,
+        "chronic_load": 40.0,
+        "context": "morning"
+      },
+      "note": "Well-recovered baseline day"
+    },
+    {
+      "day": 2,
+      "label": "poor_recovery",
+      "daily_input": {
+        "resting_hr_bpm": 70.0,
+        "hrv_ms": 38.0,
+        "sleep_hours": 5.2,
+        "sleep_quality": 54.0,
+        "acute_load": 62.0,
+        "chronic_load": 44.0,
+        "context": "morning"
+      },
+      "note": "Elevated resting HR, suppressed HRV, poor sleep, elevated acute load"
+    },
+    {
+      "day": 3,
+      "label": "partial_recovery",
+      "daily_input": {
+        "resting_hr_bpm": 62.0,
+        "hrv_ms": 54.0,
+        "sleep_hours": 7.0,
+        "sleep_quality": 74.0,
+        "acute_load": 56.0,
+        "chronic_load": 42.0,
+        "context": "morning"
+      },
+      "note": "Partial recovery after lighter day and improved sleep"
+    }
+  ]
+}

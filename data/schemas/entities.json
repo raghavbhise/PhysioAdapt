@@ -1,0 +1,13 @@
+{
+  "description": "Minimum field schemas for PhysioAdapt entities (Blueprint p. 5)",
+  "entities": {
+    "users": ["user_id", "profile_type", "timezone", "created_at"],
+    "raw_samples": ["user_id", "timestamp", "session_id", "red", "infrared", "ax", "ay", "az", "thermistor_adc", "fault_label"],
+    "daily_inputs": ["user_id", "date", "resting_hr_bpm", "hrv_ms", "sleep_hours", "sleep_quality", "acute_load", "chronic_load", "context"],
+    "qualified_metrics": ["timestamp", "metric", "value", "unit", "confidence", "valid", "rejection_reason"],
+    "baseline_state": ["user_id", "date", "rolling_means", "variability", "percentiles", "strain_index", "load_excess", "model_version"],
+    "sessions": ["session_id", "user_id", "activity", "duration_min", "intensity", "pre_capacity", "predicted_cost", "avg_hr", "hr_end", "hr_60s", "observed_cost", "error", "quality_status"],
+    "model_state": ["user_id", "version", "w0", "w1", "w2", "capacity_params", "updated_at", "last_session_id"],
+    "truth_eval_only": ["true_hr", "true_spo2", "true_capacity", "true_response", "overload_label", "seed", "scenario_id"]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "experiment": "cohort",
+  "base_config": "configs/default.json",
+  "seed": 42,
+  "n_users": 40,
+  "evaluation_days": 150,
+  "burn_in_days": 14,
+  "missing_rate": 0.03,
+  "fault_rate": 0.04,
+  "window_size_days": 10,
+  "models": [
+    "fixed_rule",
+    "population",
+    "baseline_only",
+    "personal_no_feedback",
+    "full_closed_loop",
+    "ablation_no_baseline",
+    "ablation_no_recent_load",
+    "ablation_no_current_state"
+  ]
+}
