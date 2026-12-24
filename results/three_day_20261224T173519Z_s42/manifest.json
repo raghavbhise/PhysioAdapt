@@ -1,0 +1,12 @@
+{
+  "experiment": "three_day",
+  "created_at_utc": "2026-12-24T17:35:22.391910+00:00",
+  "seed": 42,
+  "spec_version": "0.1.0-provisional",
+  "config_sha256": "931303eff1083cb9a9c019fde7d9c0908b7065fc456148d43f83c4f5fd15c3d1",
+  "git_revision": "no_git_commit",
+  "python_version": "3.14.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "synthetic_disclaimer": "All data and metrics are synthetically generated research prototype outputs, NOT clinical evidence.",
+  "metrics_file": "metrics.json"
+}

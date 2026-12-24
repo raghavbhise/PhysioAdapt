@@ -1,0 +1,7 @@
+fault,windows,ungated_hr_mae_bpm,gated_hr_mae_bpm,hr_valid_coverage,imu_valid_coverage,temp_valid_coverage,mean_hr_confidence
+none,80,0.97,0.97,1.0,1.0,1.0,0.914
+loose_strap,80,30.35,,0.0,1.0,1.0,0.285
+lost_contact,80,,,0.0,1.0,1.0,0.0
+unplugged_inertial,80,0.89,0.89,1.0,0.0,1.0,0.665
+open_thermistor,80,0.61,0.61,1.0,1.0,0.0,0.914
+combined,80,30.07,,0.0,1.0,0.0,0.285

@@ -1,0 +1,4 @@
+day,label,date,strain_index,load_excess,capacity,activity,intensity,duration_min,recommendation,predicted_cost,observed_cost,true_cost_eval_only,error,hrr_60s_bpm,w0_after,w1_after,w2_after,calibrated
+1,good_recovery,2026-01-01,0.0,0.0,100.0,cycle,moderate,60,60 min moderate cycle,69.0,74.8,74.79,5.8,26.06,1.0209,0.3,0.2,True
+2,poor_recovery,2026-01-02,3.5,0.4091,42.38,rest_mobility,low,30,30 min low rest_mobility,29.06,39.76,39.76,10.7,8.27,1.0355,0.3512,0.206,True
+3,partial_recovery,2026-01-03,1.0932,0.3333,77.88,cycle,low,60,60 min low cycle,53.57,61.48,61.48,7.91,20.8,1.0591,0.377,0.2139,True

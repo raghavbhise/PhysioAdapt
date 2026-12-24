@@ -1,0 +1,98 @@
+{
+  "clean_activity_accuracy": [
+    {
+      "activity": "rest",
+      "mean_motion_intensity_g": 0.004,
+      "ungated_hr_mae_bpm": 0.33,
+      "gated_hr_mae_bpm": 0.33,
+      "hr_coverage": 1.0,
+      "mean_spo2_simulated_pct": 98.0
+    },
+    {
+      "activity": "walk",
+      "mean_motion_intensity_g": 0.216,
+      "ungated_hr_mae_bpm": 0.7,
+      "gated_hr_mae_bpm": 0.7,
+      "hr_coverage": 1.0,
+      "mean_spo2_simulated_pct": 98.01
+    },
+    {
+      "activity": "jog",
+      "mean_motion_intensity_g": 0.414,
+      "ungated_hr_mae_bpm": 1.59,
+      "gated_hr_mae_bpm": 1.59,
+      "hr_coverage": 1.0,
+      "mean_spo2_simulated_pct": 97.36
+    },
+    {
+      "activity": "run",
+      "mean_motion_intensity_g": 0.478,
+      "ungated_hr_mae_bpm": 1.23,
+      "gated_hr_mae_bpm": 1.23,
+      "hr_coverage": 1.0,
+      "mean_spo2_simulated_pct": 96.91
+    }
+  ],
+  "fault_gating": [
+    {
+      "fault": "none",
+      "windows": 80,
+      "ungated_hr_mae_bpm": 0.97,
+      "gated_hr_mae_bpm": 0.97,
+      "hr_valid_coverage": 1.0,
+      "imu_valid_coverage": 1.0,
+      "temp_valid_coverage": 1.0,
+      "mean_hr_confidence": 0.914
+    },
+    {
+      "fault": "loose_strap",
+      "windows": 80,
+      "ungated_hr_mae_bpm": 30.35,
+      "gated_hr_mae_bpm": null,
+      "hr_valid_coverage": 0.0,
+      "imu_valid_coverage": 1.0,
+      "temp_valid_coverage": 1.0,
+      "mean_hr_confidence": 0.285
+    },
+    {
+      "fault": "lost_contact",
+      "windows": 80,
+      "ungated_hr_mae_bpm": null,
+      "gated_hr_mae_bpm": null,
+      "hr_valid_coverage": 0.0,
+      "imu_valid_coverage": 1.0,
+      "temp_valid_coverage": 1.0,
+      "mean_hr_confidence": 0.0
+    },
+    {
+      "fault": "unplugged_inertial",
+      "windows": 80,
+      "ungated_hr_mae_bpm": 0.89,
+      "gated_hr_mae_bpm": 0.89,
+      "hr_valid_coverage": 1.0,
+      "imu_valid_coverage": 0.0,
+      "temp_valid_coverage": 1.0,
+      "mean_hr_confidence": 0.665
+    },
+    {
+      "fault": "open_thermistor",
+      "windows": 80,
+      "ungated_hr_mae_bpm": 0.61,
+      "gated_hr_mae_bpm": 0.61,
+      "hr_valid_coverage": 1.0,
+      "imu_valid_coverage": 1.0,
+      "temp_valid_coverage": 0.0,
+      "mean_hr_confidence": 0.914
+    },
+    {
+      "fault": "combined",
+      "windows": 80,
+      "ungated_hr_mae_bpm": 30.07,
+      "gated_hr_mae_bpm": null,
+      "hr_valid_coverage": 0.0,
+      "imu_valid_coverage": 1.0,
+      "temp_valid_coverage": 0.0,
+      "mean_hr_confidence": 0.285
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+model,label,mae,rmse,accuracy,precision,recall,f1,tp,fp,tn,fn,n_eval_sessions
+fixed_rule,Fixed rule,11.9164,16.9369,0.7595,0.9634,0.193,0.3216,342,13,4215,1430,6000
+population,Population,8.8587,12.366,0.8393,0.7593,0.6676,0.7105,1183,375,3853,589,6000
+baseline_only,Baseline only,9.1504,12.4712,0.8203,0.7803,0.5451,0.6419,966,272,3956,806,6000
+personal_no_feedback,"Personal, no feedback",9.0762,12.3754,0.8223,0.7788,0.5564,0.6491,986,280,3948,786,6000
+full_closed_loop,Full closed loop,2.7551,4.1322,0.9302,0.9078,0.8499,0.8779,1506,153,4075,266,6000
+ablation_no_baseline,No baseline,3.6672,5.5601,0.9422,0.9326,0.8668,0.8985,1536,111,4117,236,6000
+ablation_no_recent_load,No recent load,2.7668,4.1411,0.9285,0.9077,0.8437,0.8745,1495,152,4076,277,6000
+ablation_no_current_state,No current state,4.9285,7.501,0.9132,0.9439,0.7506,0.8362,1330,79,4149,442,6000

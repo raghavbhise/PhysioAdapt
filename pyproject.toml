@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "physioadapt"
+version = "0.1.0"
+description = "Wearable System for Dynamic Personalized Activity Capacity Estimation and Response-Based Adaptation (Research Prototype)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "Proprietary - Research Prototype (Private Draft)"}
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "scipy>=1.14",
+    "scikit-learn>=1.5",
+    "matplotlib>=3.9",
+    "plotly>=5.24",
+    "streamlit>=1.40",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[tool.setuptools.packages.find]
+where = ["src", "."]
+include = ["physioadapt*", "simulation*", "experiments*", "dashboard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
